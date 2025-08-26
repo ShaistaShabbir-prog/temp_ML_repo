@@ -1,1 +1,3 @@
-# Welcome to Template ML Repo Docs
+# Documentation
+
+Starter docs for temp_ML_repo.

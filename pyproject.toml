@@ -1,4 +1,21 @@
+[build-system]
+requires = ['setuptools', 'wheel']
+build-backend = 'setuptools.build_meta'
+
 [project]
-name = 'template-ml-repo'
+name = 'temp-ml-repo'
 version = '0.1.0'
+description = 'Template ML repo with Optuna + LightGBM'
+authors = [{name='Shaista Shabbir'}]
 requires-python = '>=3.9'
+dependencies = ['typer','optuna','lightgbm','scikit-learn','pandas','joblib']
+
+[project.optional-dependencies]
+dev = ['ruff','mypy','pytest','pre-commit']
+
+[tool.ruff]
+line-length = 88
+
+[tool.ruff.lint]
+select = ['E','F','I','B']
+
